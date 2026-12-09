@@ -1,0 +1,6 @@
+{
+  "name": "Pifagor teoremasi — Geometrik isbotlar va amaliy masalalar",
+  "description": "Pifagor teoremasi (a² + b² = c²), uning to‘rtta vizual isboti, amaliy masalalar va interaktiv kalkulyator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
